@@ -67,7 +67,9 @@ enum Priority {
 
 - `GET /tasks` — список задач с пагинацией, фильтрами и сортировкой
 - `GET /tasks/:id` — получить задачу по `id`
-{{ ... }}
+- `POST /tasks`
+- `PUT /tasks/:id`
+- `DELETE /tasks/:id`
 {
   "data": [ /* массив задач */ ],
   "meta": { "page": 2, "limit": 5, "total": 42, "pages": 9 }
